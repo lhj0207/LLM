@@ -1,0 +1,25 @@
+# 実測に用いた Python 3.11 / Windows / CUDA 12.6 の依存バージョン
+# torch は PyTorch 公式の cu126 インデックスから取得する。
+colorama==0.4.6
+contourpy==1.3.3
+cycler==0.12.1
+filelock==4.6.1
+fonttools==4.69.1
+fsspec==2026.9.0
+Jinja2==3.1.6
+kiwisolver==1.5.1
+MarkupSafe==3.0.3
+matplotlib==3.11.2
+mpmath==1.3.0
+networkx==3.6.1
+numpy==2.4.6
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.4
+python-dateutil==4.0.0
+regex==2026.12.19
+sympy==1.14.0
+torch==2.14.1+cu126
+tqdm==4.70.2
+typing_extensions==4.16.0
+tzdata==2026.6
